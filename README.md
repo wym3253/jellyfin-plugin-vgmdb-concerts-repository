@@ -1,4 +1,4 @@
-# VGMdb Concerts Plugin Repository
+# Bangumi Concerts Plugin Repository
 
 This public repository contains only the Jellyfin catalog manifest and compiled release packages.
 
