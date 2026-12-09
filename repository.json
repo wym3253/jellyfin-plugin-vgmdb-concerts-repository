@@ -1,15 +1,24 @@
 [
   {
     "guid": "553a22b2-1600-47c1-99e7-367c69ce0c09",
-    "name": "VGMdb Concerts",
+    "name": "Bangumi Concerts",
     "description": "Concert metadata and artwork from the official Bangumi API, with optional MusicBrainz performers and setlists.",
     "overview": "Bangumi metadata and covers for concert videos.",
     "owner": "linkthis",
     "category": "Metadata",
+    "imageUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/cover.png",
     "versions": [
       {
+        "version": "3.1.0.0",
+        "changelog": "Bangumi Concerts 3.1.0\n\n- Renamed to Bangumi Concerts. Jellyfin finds updates by name and GUID, so uninstall VGMdb Concerts, restart, and install Bangumi Concerts once; settings are kept.\n- Adds a plugin cover to the catalog.\n- Fixes the settings page layout of checkboxes and the folder mapping box on current Jellyfin web clients.\n- Removes unused code; matching and metadata are unchanged.\n\n- Plugin version: 3.1.0.0\n- Target Jellyfin ABI: 12.1.0.0\n- Source commit: 0c43591659bbff1e417d09faccf613c353213cc9\n- Plugin GUID: 553a22b2-1600-47c1-99e7-367c69ce0c09\n",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/3.1.0.0.zip",
+        "checksum": "c4cb8346e82d952bb1f82e4380319a4c",
+        "timestamp": "2026-12-09T11:40:39Z"
+      },
+      {
         "version": "3.0.1.0",
-        "changelog": "VGMdb Concerts 3.0.1\n\n- Keeps the Jellyfin catalog name VGMdb Concerts, which Jellyfin uses with the plugin GUID to find updates, so installed copies are offered this version again.\n- Rewritten around the official Bangumi API; VGMdb and AnitomySharp are removed. Run the repair task after upgrading.\n- Matches infobox aliases, the legacy Bangumi search, quoted subtitles, and romanized titles, and accepts [bgm=ID] pins and the official Bangumi plugin's IDs after validation.\n- Adds Bangumi cast, rating, organizer, and episode notes, and optional MusicBrainz performers, venue, and setlist.\n\n- Plugin version: 3.0.1.0\n- Target Jellyfin ABI: 12.1.0.0\n- Source commit: c6c5cca0e8ee467d5bc23e7d2dd182195649b883\n- Plugin GUID: 553a22b2-1600-47c1-99e7-367c69ce0c09\n",
+        "changelog": "Bangumi Concerts 3.0.1",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/3.0.1.0.zip",
         "checksum": "e438ed99bd2f627902896a9df2d3bf6e",
@@ -17,7 +26,7 @@
       },
       {
         "version": "3.0.0.0",
-        "changelog": "VGMdb Concerts 3.0.0",
+        "changelog": "Bangumi Concerts 3.0.0",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/3.0.0.0.zip",
         "checksum": "d53b3bd2c1a73fb167956300ef0ad757",
@@ -25,7 +34,7 @@
       },
       {
         "version": "2.2.1.0",
-        "changelog": "VGMdb Concerts 2.2.1",
+        "changelog": "Bangumi Concerts 2.2.1",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/2.2.1.0.zip",
         "checksum": "1ae252aeb6e80cbfe541f5f44db1b4dc",
@@ -33,7 +42,7 @@
       },
       {
         "version": "2.2.0.0",
-        "changelog": "VGMdb Concerts 2.2.0",
+        "changelog": "Bangumi Concerts 2.2.0",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/2.2.0.0.zip",
         "checksum": "342b30fa527298befa58d721c8a2a86b",
@@ -41,7 +50,7 @@
       },
       {
         "version": "2.1.9.0",
-        "changelog": "VGMdb Concerts 2.1.9",
+        "changelog": "Bangumi Concerts 2.1.9",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/2.1.9.0.zip",
         "checksum": "ebaa964613ae67bfe3bb1e4fa10e7b55",
@@ -49,7 +58,7 @@
       },
       {
         "version": "2.1.8.0",
-        "changelog": "VGMdb Concerts 2.1.8",
+        "changelog": "Bangumi Concerts 2.1.8",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/2.1.8.0.zip",
         "checksum": "65f75036c4873a71ea144e6d8cf0c7cd",
@@ -57,7 +66,7 @@
       },
       {
         "version": "2.1.7.0",
-        "changelog": "VGMdb Concerts 2.1.7",
+        "changelog": "Bangumi Concerts 2.1.7",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/2.1.7.0.zip",
         "checksum": "349a52a2af74d84f2284fe2fb3f09e21",
@@ -65,7 +74,7 @@
       },
       {
         "version": "2.1.6.0",
-        "changelog": "VGMdb Concerts 2.1.6",
+        "changelog": "Bangumi Concerts 2.1.6",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/2.1.6.0.zip",
         "checksum": "fe6ba79848901546d928635ee041ed18",
@@ -73,7 +82,7 @@
       },
       {
         "version": "2.1.5.0",
-        "changelog": "VGMdb Concerts 2.1.5",
+        "changelog": "Bangumi Concerts 2.1.5",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/2.1.5.0.zip",
         "checksum": "eda288f67aa706252f102c5e30712639",
@@ -81,7 +90,7 @@
       },
       {
         "version": "2.1.4.0",
-        "changelog": "VGMdb Concerts 2.1.4",
+        "changelog": "Bangumi Concerts 2.1.4",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/2.1.4.0.zip",
         "checksum": "1a15b5c7a6537e8630f5ac4c39cc2691",
@@ -89,7 +98,7 @@
       },
       {
         "version": "2.1.3.0",
-        "changelog": "VGMdb Concerts 2.1.3",
+        "changelog": "Bangumi Concerts 2.1.3",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/2.1.3.0.zip",
         "checksum": "369446fc0ff251e708cd9a028d958247",
@@ -97,7 +106,7 @@
       },
       {
         "version": "2.1.2.0",
-        "changelog": "VGMdb Concerts 2.1.2",
+        "changelog": "Bangumi Concerts 2.1.2",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/2.1.2.0.zip",
         "checksum": "de64aa22d9ab713f96090842896cae4c",
@@ -105,7 +114,7 @@
       },
       {
         "version": "2.1.1.0",
-        "changelog": "VGMdb Concerts 2.1.1",
+        "changelog": "Bangumi Concerts 2.1.1",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/2.1.1.0.zip",
         "checksum": "8a6bc850c92c26d976872c66b870fd80",
@@ -113,7 +122,7 @@
       },
       {
         "version": "2.1.0.0",
-        "changelog": "VGMdb Concerts 2.1.0",
+        "changelog": "Bangumi Concerts 2.1.0",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/2.1.0.0.zip",
         "checksum": "c5b7e81b18f87552772a111008c407d9",
@@ -121,7 +130,7 @@
       },
       {
         "version": "2.0.0.0",
-        "changelog": "VGMdb Concerts 2.0.0",
+        "changelog": "Bangumi Concerts 2.0.0",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/2.0.0.0.zip",
         "checksum": "48bd24471ee2e9d5204cb6d2bb1f3304",
@@ -129,7 +138,7 @@
       },
       {
         "version": "1.8.0.0",
-        "changelog": "VGMdb Concerts 1.8.0",
+        "changelog": "Bangumi Concerts 1.8.0",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.8.0.0.zip",
         "checksum": "8394a8795d66f204cb75c49e1d6d45cf",
@@ -137,7 +146,7 @@
       },
       {
         "version": "1.7.9.0",
-        "changelog": "VGMdb Concerts 1.7.9",
+        "changelog": "Bangumi Concerts 1.7.9",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.7.9.0.zip",
         "checksum": "c7b25ced30f75648d5f6d6f9f271601f",
@@ -145,7 +154,7 @@
       },
       {
         "version": "1.7.8.0",
-        "changelog": "VGMdb Concerts 1.7.8",
+        "changelog": "Bangumi Concerts 1.7.8",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.7.8.0.zip",
         "checksum": "8acada37ce501feb99684f967842753f",
@@ -153,7 +162,7 @@
       },
       {
         "version": "1.7.7.0",
-        "changelog": "VGMdb Concerts 1.7.7",
+        "changelog": "Bangumi Concerts 1.7.7",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.7.7.0.zip",
         "checksum": "9243c31799570b95097a3a39e0effef0",
@@ -161,7 +170,7 @@
       },
       {
         "version": "1.7.6.0",
-        "changelog": "VGMdb Concerts 1.7.6",
+        "changelog": "Bangumi Concerts 1.7.6",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.7.6.0.zip",
         "checksum": "d121c286e7e74e9a66d6559f1b4d3e2d",
@@ -169,7 +178,7 @@
       },
       {
         "version": "1.7.5.0",
-        "changelog": "VGMdb Concerts 1.7.5",
+        "changelog": "Bangumi Concerts 1.7.5",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.7.5.0.zip",
         "checksum": "846d0fcee342d2c3731226717a8c047e",
@@ -177,7 +186,7 @@
       },
       {
         "version": "1.7.4.0",
-        "changelog": "VGMdb Concerts 1.7.4",
+        "changelog": "Bangumi Concerts 1.7.4",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.7.4.0.zip",
         "checksum": "d64d329fdd906f5102dcfdef39a12438",
@@ -185,7 +194,7 @@
       },
       {
         "version": "1.7.3.0",
-        "changelog": "VGMdb Concerts 1.7.3",
+        "changelog": "Bangumi Concerts 1.7.3",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.7.3.0.zip",
         "checksum": "cd273f4635cb57fdfdc2d146853d0fcc",
@@ -193,7 +202,7 @@
       },
       {
         "version": "1.7.2.0",
-        "changelog": "VGMdb Concerts 1.7.2",
+        "changelog": "Bangumi Concerts 1.7.2",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.7.2.0.zip",
         "checksum": "8fb4ebcdddcf8bb8597dd8b6ffff280e",
@@ -201,7 +210,7 @@
       },
       {
         "version": "1.7.1.0",
-        "changelog": "VGMdb Concerts 1.7.1",
+        "changelog": "Bangumi Concerts 1.7.1",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.7.1.0.zip",
         "checksum": "c015e2b5a62b01d49c6f70af26d0e514",
@@ -209,7 +218,7 @@
       },
       {
         "version": "1.7.0.0",
-        "changelog": "VGMdb Concerts 1.7.0",
+        "changelog": "Bangumi Concerts 1.7.0",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.7.0.0.zip",
         "checksum": "0e431eb8992e46523a9ecea98b119ac1",
@@ -217,7 +226,7 @@
       },
       {
         "version": "1.6.0.0",
-        "changelog": "VGMdb Concerts 1.6.0",
+        "changelog": "Bangumi Concerts 1.6.0",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.6.0.0.zip",
         "checksum": "833521189866b983a279d912d7e72a11",
@@ -225,7 +234,7 @@
       },
       {
         "version": "1.5.2.0",
-        "changelog": "VGMdb Concerts 1.5.2",
+        "changelog": "Bangumi Concerts 1.5.2",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.5.2.0.zip",
         "checksum": "e4904ebec611d1fac48c1ff4e4877b2e",
@@ -233,7 +242,7 @@
       },
       {
         "version": "1.5.1.0",
-        "changelog": "VGMdb Concerts 1.5.1",
+        "changelog": "Bangumi Concerts 1.5.1",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.5.1.0.zip",
         "checksum": "a1ed0bd5078efc8ff07261c19fdac687",
@@ -241,7 +250,7 @@
       },
       {
         "version": "1.5.0.0",
-        "changelog": "VGMdb Concerts 1.5.0",
+        "changelog": "Bangumi Concerts 1.5.0",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.5.0.0.zip",
         "checksum": "67a707c8ca1704cd99c859d54b58f6d2",
@@ -249,7 +258,7 @@
       },
       {
         "version": "1.4.4.0",
-        "changelog": "VGMdb Concerts 1.4.4",
+        "changelog": "Bangumi Concerts 1.4.4",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.4.4.0.zip",
         "checksum": "e3ab8eeb0901b7a73049f3b39be4a28d",
@@ -257,7 +266,7 @@
       },
       {
         "version": "1.4.3.0",
-        "changelog": "VGMdb Concerts 1.4.3",
+        "changelog": "Bangumi Concerts 1.4.3",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.4.3.0.zip",
         "checksum": "b0998c556b3bb72571a7bdf9d5d158ba",
@@ -265,7 +274,7 @@
       },
       {
         "version": "1.4.2.0",
-        "changelog": "VGMdb Concerts 1.4.2",
+        "changelog": "Bangumi Concerts 1.4.2",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.4.2.0.zip",
         "checksum": "0f7b90e1f0c0f0b85976caff0ab7f29f",
@@ -273,7 +282,7 @@
       },
       {
         "version": "1.4.1.0",
-        "changelog": "VGMdb Concerts 1.4.1",
+        "changelog": "Bangumi Concerts 1.4.1",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.4.1.0.zip",
         "checksum": "c2dc867fb5fa9813ea070b2d4f8ec001",
@@ -281,7 +290,7 @@
       },
       {
         "version": "1.4.0.0",
-        "changelog": "VGMdb Concerts 1.4.0",
+        "changelog": "Bangumi Concerts 1.4.0",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.4.0.0.zip",
         "checksum": "edea57196d9c3a5a44cf81e20e70f88d",
@@ -289,7 +298,7 @@
       },
       {
         "version": "1.3.0.0",
-        "changelog": "VGMdb Concerts 1.3.0",
+        "changelog": "Bangumi Concerts 1.3.0",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.3.0.0.zip",
         "checksum": "c3a6e01d58d344b2cfd89c598ff89e2c",
@@ -297,7 +306,7 @@
       },
       {
         "version": "1.2.0.0",
-        "changelog": "VGMdb Concerts 1.2.0",
+        "changelog": "Bangumi Concerts 1.2.0",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.2.0.0.zip",
         "checksum": "f1afddfad4b777f759f37d7211222886",
@@ -305,7 +314,7 @@
       },
       {
         "version": "1.1.0.0",
-        "changelog": "VGMdb Concerts 1.1.0",
+        "changelog": "Bangumi Concerts 1.1.0",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.1.0.0.zip",
         "checksum": "81fd358c0930f8b5dce739d2029587cc",
@@ -313,7 +322,7 @@
       },
       {
         "version": "1.0.0.0",
-        "changelog": "VGMdb Concerts 1.0.0",
+        "changelog": "Bangumi Concerts 1.0.0",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/1.0.0.0.zip",
         "checksum": "f56ea1347ed007afa9ee9a75095440e1",
