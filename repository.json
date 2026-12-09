@@ -9,8 +9,16 @@
     "imageUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/cover.png",
     "versions": [
       {
+        "version": "3.2.1.0",
+        "changelog": "Bangumi Concerts 3.2.1\n\n- A Bangumi film with the folder's title now hides a concert folder only when the folder names a year, so concerts with a same-named cinema screening keep their local titles.\n- Image downloads also refuse IPv6 addresses that embed a private IPv4 address.\n- The repair task skips a movie with a warning while Bangumi is unavailable instead of logging an error.\n- Releases reuse a passed CI run of the same commit instead of testing it again.\n\n- Plugin version: 3.2.1.0\n- Target Jellyfin ABI: 12.1.0.0\n- Source commit: 34b343482d48b38c51def5f6357a58cbbae2cc3e\n- Plugin GUID: 553a22b2-1600-47c1-99e7-367c69ce0c09\n",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/3.2.1.0.zip",
+        "checksum": "4c104ec994c9aae5578b4cad477c3276",
+        "timestamp": "2026-12-09T13:04:56Z"
+      },
+      {
         "version": "3.2.0.0",
-        "changelog": "Bangumi Concerts 3.2.0\n\n- Folders named with \"Live\" or \"Lives\" are recognized again; when Bangumi has the folder's title and year only as a film, the movie is left to other providers.\n- The repair task now refreshes only movies whose description would change, instead of every recognized movie the plugin cannot claim on each run.\n- Image downloads reach only public hosts and check every redirect.\n- Settings saved and cached Bangumi decisions now stay in step; stored IDs are reused only when they still match the folder; MusicBrainz searches from the concert's first day.\n- The release workflow builds with a read-only token and publishes from a separate job.\n\n- Plugin version: 3.2.0.0\n- Target Jellyfin ABI: 12.1.0.0\n- Source commit: fbe004e0076534a667ac5ca2fc8eaea1df6c1a61\n- Plugin GUID: 553a22b2-1600-47c1-99e7-367c69ce0c09\n",
+        "changelog": "Bangumi Concerts 3.2.0",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/3.2.0.0.zip",
         "checksum": "890f7a7a2daf5f7e1093608c6c161a20",
