@@ -9,8 +9,16 @@
     "imageUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/cover.png",
     "versions": [
       {
+        "version": "3.2.0.0",
+        "changelog": "Bangumi Concerts 3.2.0\n\n- Folders named with \"Live\" or \"Lives\" are recognized again; when Bangumi has the folder's title and year only as a film, the movie is left to other providers.\n- The repair task now refreshes only movies whose description would change, instead of every recognized movie the plugin cannot claim on each run.\n- Image downloads reach only public hosts and check every redirect.\n- Settings saved and cached Bangumi decisions now stay in step; stored IDs are reused only when they still match the folder; MusicBrainz searches from the concert's first day.\n- The release workflow builds with a read-only token and publishes from a separate job.\n\n- Plugin version: 3.2.0.0\n- Target Jellyfin ABI: 12.1.0.0\n- Source commit: fbe004e0076534a667ac5ca2fc8eaea1df6c1a61\n- Plugin GUID: 553a22b2-1600-47c1-99e7-367c69ce0c09\n",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/3.2.0.0.zip",
+        "checksum": "890f7a7a2daf5f7e1093608c6c161a20",
+        "timestamp": "2026-12-09T12:45:47Z"
+      },
+      {
         "version": "3.1.0.0",
-        "changelog": "Bangumi Concerts 3.1.0\n\n- Renamed to Bangumi Concerts. Jellyfin finds updates by name and GUID, so uninstall VGMdb Concerts, restart, and install Bangumi Concerts once; settings are kept.\n- Adds a plugin cover to the catalog.\n- Fixes the settings page layout of checkboxes and the folder mapping box on current Jellyfin web clients.\n- Removes unused code; matching and metadata are unchanged.\n\n- Plugin version: 3.1.0.0\n- Target Jellyfin ABI: 12.1.0.0\n- Source commit: 0c43591659bbff1e417d09faccf613c353213cc9\n- Plugin GUID: 553a22b2-1600-47c1-99e7-367c69ce0c09\n",
+        "changelog": "Bangumi Concerts 3.1.0",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/3.1.0.0.zip",
         "checksum": "c4cb8346e82d952bb1f82e4380319a4c",
