@@ -2,15 +2,23 @@
   {
     "guid": "553a22b2-1600-47c1-99e7-367c69ce0c09",
     "name": "Bangumi Concerts",
-    "description": "Concert metadata and artwork from the official Bangumi API, with optional MusicBrainz performers and setlists.",
+    "description": "Identifies concert videos with performance subjects from the official Bangumi API, with optional MusicBrainz performers, venue, and setlist.",
     "overview": "Bangumi metadata and covers for concert videos.",
     "owner": "linkthis",
     "category": "Metadata",
     "imageUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/cover.png",
     "versions": [
       {
+        "version": "3.3.0.0",
+        "changelog": "- Requires Jellyfin 12.4.\n- Collections of concerts without an organizer get their description, date, and genres again.\n- An unmatched concert keeps its local titles while Wikidata is unavailable, instead of getting no metadata.\n- A scan sends far fewer requests: Bangumi search results are used as they are, and only the selected subject is loaded. Refreshing a folder shares the responses between its files.\n- A server that asks for a long pause is no longer retried early, with the query cache turned off too, MusicBrainz retries keep to one request per second, oversized responses are not downloaded again, and a dead IPv6 route no longer blocks covers.\n- Changed DNS records are noticed without a restart, and a proxy no longer needs direct access for certificate revocation lists.\n- Empty search results are cached for 15 minutes, so the Days of one concert no longer repeat the same MusicBrainz search.\n- The repair task and the artwork repair work on Jellyfin's current library items, so they no longer undo changes made meanwhile.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/3.3.0.0.zip",
+        "checksum": "9c0ef32d1348a7d1d45e0864fdc8c148",
+        "timestamp": "2026-12-25T04:57:38Z"
+      },
+      {
         "version": "3.2.1.0",
-        "changelog": "Bangumi Concerts 3.2.1\n\n- A Bangumi film with the folder's title now hides a concert folder only when the folder names a year, so concerts with a same-named cinema screening keep their local titles.\n- Image downloads also refuse IPv6 addresses that embed a private IPv4 address.\n- The repair task skips a movie with a warning while Bangumi is unavailable instead of logging an error.\n- Releases reuse a passed CI run of the same commit instead of testing it again.\n\n- Plugin version: 3.2.1.0\n- Target Jellyfin ABI: 12.1.0.0\n- Source commit: 34b343482d48b38c51def5f6357a58cbbae2cc3e\n- Plugin GUID: 553a22b2-1600-47c1-99e7-367c69ce0c09\n",
+        "changelog": "Bangumi Concerts 3.2.1",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/3.2.1.0.zip",
         "checksum": "4c104ec994c9aae5578b4cad477c3276",

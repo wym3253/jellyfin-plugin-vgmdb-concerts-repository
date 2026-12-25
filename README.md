@@ -1,13 +1,11 @@
-# Bangumi Concerts Plugin Repository
+# Bangumi Concerts plugin repository
 
-This public repository contains only the Jellyfin catalog manifest and compiled release packages.
+This repository holds only the Jellyfin catalog and the released packages. Every stable version stays available for rollback with its original package, checksum, and Jellyfin version.
 
-Stable historical packages and their versioned URLs remain available for rollback. Each version retains its original Jellyfin ABI and package checksum.
-
-Add this URL under **Jellyfin Dashboard → Plugins → Repositories**:
+Add this address in Jellyfin under **Dashboard → Plugins → Repositories**:
 
 https://wym3253.github.io/jellyfin-plugin-vgmdb-concerts-repository/repository.json
 
-Raw GitHub fallback:
+Alternative address, served by GitHub directly:
 
 https://raw.githubusercontent.com/wym3253/jellyfin-plugin-vgmdb-concerts-repository/main/repository.json
